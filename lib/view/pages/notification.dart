@@ -1,5 +1,5 @@
 import 'package:flipcart_project/core/appcolor.dart';
-import 'package:flipcart_project/view/pages/widget/notificationbar.dart';
+import 'package:flipcart_project/view/widget/notificationbar.dart';
 import 'package:flutter/material.dart';
 
 class NotificationPage extends StatelessWidget {

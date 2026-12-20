@@ -1,6 +1,7 @@
+
 import 'package:flipcart_project/core/appcolor.dart';
-import 'package:flipcart_project/view/pages/widget/accountsetings.dart';
-import 'package:flipcart_project/view/pages/widget/profilepage.dart';
+import 'package:flipcart_project/view/widget/accountsetings.dart';
+import 'package:flipcart_project/view/widget/profilepage.dart';
 import 'package:flutter/material.dart';
 
 class Profile extends StatelessWidget {
@@ -10,7 +11,10 @@ class Profile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Hey! Punnya', style: TextStyle(fontWeight: .bold)),
+        title: Text(
+          'Hey! Punnya',
+          style: TextStyle(fontWeight: .bold),
+        ),
         titleSpacing: 10,
         centerTitle: false,
         backgroundColor: Appcolor.secondaryColor,
@@ -40,7 +44,6 @@ class Profile extends StatelessWidget {
                     profileicon: Icons.favorite,
                   ),
                   SizedBox(height: 15),
-
                   Profilepage(
                     profiletext: 'Help Center',
                     profileicon: Icons.headphones,
@@ -49,18 +52,25 @@ class Profile extends StatelessWidget {
               ),
             ],
           ),
+
           SizedBox(height: 8),
+
           Container(
             height: 9,
             width: double.infinity,
             color: const Color.fromARGB(255, 231, 231, 231),
           ),
+
           SizedBox(height: 8),
+
           ListTile(
             leading: SizedBox(
               width: 40,
               height: 50,
-              child: Image.asset('assets/professional-check-verify-valid-email-.avif', fit: BoxFit.cover),
+              child: Image.asset(
+                'assets/professional-check-verify-valid-email-.avif',
+                fit: BoxFit.cover,
+              ),
             ),
             title: Text(
               'Add/Verify your Email',
@@ -69,7 +79,6 @@ class Profile extends StatelessWidget {
             subtitle: Text('Get latest updates of your orders'),
             trailing: ElevatedButton(
               onPressed: () {},
-              child: Text('Update'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Appcolor.primaryColor,
                 foregroundColor: Appcolor.secondaryColor,
@@ -77,9 +86,12 @@ class Profile extends StatelessWidget {
                   borderRadius: BorderRadiusGeometry.circular(10),
                 ),
               ),
+              child: Text('Update'),
             ),
           ),
+
           SizedBox(height: 8),
+
           Container(
             height: 10,
             width: double.infinity,
@@ -87,13 +99,18 @@ class Profile extends StatelessWidget {
           ),
 
           SizedBox(height: 8),
+
           Padding(
             padding: const EdgeInsets.only(left: 15),
             child: Text(
               'Credit Options',
-              style: TextStyle(fontWeight: .bold, fontSize: 20),
+              style: TextStyle(
+                fontWeight: .bold,
+                fontSize: 20,
+              ),
             ),
           ),
+
           ListTile(
             leading: Icon(
               Icons.payment,
@@ -103,21 +120,28 @@ class Profile extends StatelessWidget {
             title: Text('Flipkart Pay Later'),
             subtitle: Text('Get ₹10,000 worth Times Prime benefits'),
           ),
+
           SizedBox(height: 8),
+
           Container(
             height: 10,
             width: double.infinity,
             color: const Color.fromARGB(255, 231, 231, 231),
           ),
+
           SizedBox(height: 8),
 
           Padding(
             padding: const EdgeInsets.only(left: 15),
             child: Text(
               'Account Settings',
-              style: TextStyle(fontWeight: .bold, fontSize: 20),
+              style: TextStyle(
+                fontWeight: .bold,
+                fontSize: 20,
+              ),
             ),
           ),
+
           Accountsetings(
             accicons: Icons.workspace_premium_outlined,
             acctxt: 'Flipkart Plus',
@@ -144,16 +168,24 @@ class Profile extends StatelessWidget {
           ),
 
           SizedBox(height: 8),
+
           Container(
             height: 10,
             width: double.infinity,
             color: const Color.fromARGB(255, 231, 231, 231),
           ),
+
           SizedBox(height: 8),
 
           Padding(
             padding: const EdgeInsets.only(left: 15),
-            child: Text('My Activity',style: TextStyle(fontWeight: .bold,fontSize: 20),),
+            child: Text(
+              'My Activity',
+              style: TextStyle(
+                fontWeight: .bold,
+                fontSize: 20,
+              ),
+            ),
           ),
         ],
       ),

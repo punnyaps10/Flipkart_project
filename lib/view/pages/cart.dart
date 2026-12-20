@@ -1,6 +1,7 @@
+
 import 'package:flipcart_project/core/appcolor.dart';
-import 'package:flipcart_project/view/pages/widget/cartcontainer.dart';
-import 'package:flipcart_project/view/pages/widget/savelater.dart';
+import 'package:flipcart_project/view/widget/cartcontainer.dart';
+import 'package:flipcart_project/view/widget/savelater.dart';
 import 'package:flutter/material.dart';
 
 class Cart extends StatelessWidget {
@@ -20,12 +21,13 @@ class Cart extends StatelessWidget {
           bottom: TabBar(
             labelColor: Appcolor.primaryColor,
             labelStyle: TextStyle(fontSize: 20),
-
             indicator: UnderlineTabIndicator(
-              borderSide: BorderSide(color: Appcolor.primaryColor, width: 4),
+              borderSide: BorderSide(
+                color: Appcolor.primaryColor,
+                width: 4,
+              ),
               insets: EdgeInsets.symmetric(horizontal: 100),
             ),
-
             tabs: [
               Tab(text: 'Flipkart(1)'),
               Tab(text: 'Grocery'),
@@ -60,29 +62,32 @@ class Cart extends StatelessWidget {
               subtitle: Text('54B,New Ghadhi Puram Fifth Flat..'),
               trailing: ElevatedButton(
                 onPressed: () {},
-                child: Text('Change'),
                 style: ElevatedButton.styleFrom(
                   foregroundColor: Appcolor.primaryColor,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadiusGeometry.circular(10),
                   ),
                 ),
+                child: Text('Change'),
               ),
             ),
+
             Divider(),
 
             Cartcontainer(),
+
             Divider(),
 
-            Container(
+            SizedBox(
               height: 50,
               width: double.infinity,
-
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceAround,
-
                 children: [
-                  Savelater(nameicons: Icons.delete_outline, names: 'Remove'),
+                  Savelater(
+                    nameicons: Icons.delete_outline,
+                    names: 'Remove',
+                  ),
                   VerticalDivider(width: 10, thickness: 2),
                   Savelater(
                     nameicons: Icons.archive_outlined,
@@ -96,12 +101,17 @@ class Cart extends StatelessWidget {
                 ],
               ),
             ),
+
             Divider(),
+
             ListTile(
               leading: Icon(Icons.add_box_outlined),
               title: Text(
                 'Extened Warrenty Plan by...',
-                style: TextStyle(fontWeight: .bold, fontSize: 18),
+                style: TextStyle(
+                  fontWeight: .bold,
+                  fontSize: 18,
+                ),
               ),
               trailing: Icon(
                 Icons.arrow_drop_up,
@@ -110,84 +120,95 @@ class Cart extends StatelessWidget {
               ),
             ),
 
-            Container(
-              child: Column(
-                crossAxisAlignment: .start,
-                children: [
-                  ListTile(
-                    leading: SizedBox(
-                      width: 100,
-                      child: Image.asset(
-                        'assets/WhatsApp Image 2026-05-17 at 14.35.20.jpeg',
-                      ),
-                    ),
-                    title: Text(
-                      'Extented Warrenty for \nHeadphone',
-                      style: TextStyle(fontWeight: .bold),
-                    ),
-                    subtitle: Text('Year'),
-                  ),
-                  Padding(
-                    padding: const EdgeInsets.only(left: 25),
-                    child: RichText(
-                      text: TextSpan(
-                        style: TextStyle(color: Colors.black),
-                        children: [
-                          TextSpan(
-                            text: '51% Off',
-                            style: TextStyle(
-                              color: Colors.green,
-                              fontWeight: .bold,
-                              fontSize: 20,
-                            ),
-                          ),
-                          TextSpan(
-                            text: '   ₹39',
-                            style: TextStyle(fontSize: 20, color: Colors.grey),
-                          ),
-                          TextSpan(
-                            text: '  ₹19\n',
-                            style: TextStyle(fontSize: 20, fontWeight: .bold),
-                          ),
-                          TextSpan(text: '\n'),
-                          TextSpan(
-                            text:
-                                'Get Full Warranty Coverage and protection against \ndamages. Add Extended Warranty to Make Your\nproducts',
-                            style: TextStyle(fontSize: 15),
-                          ),
-                        ],
-                      ),
+            Column(
+              crossAxisAlignment: .start,
+              children: [
+                ListTile(
+                  leading: SizedBox(
+                    width: 100,
+                    child: Image.asset(
+                      'assets/WhatsApp Image 2026-05-17 at 14.35.20.jpeg',
                     ),
                   ),
-                  Divider(),
-                  Container(
-                    padding: EdgeInsets.only(left: 20, right: 20),
-                    height: 100,
-                    width: double.infinity,
-                    color: Appcolor.secondaryColor,
-                    child: Row(
-                      mainAxisAlignment: .spaceBetween,
+                  title: Text(
+                    'Extented Warrenty for \nHeadphone',
+                    style: TextStyle(fontWeight: .bold),
+                  ),
+                  subtitle: Text('Year'),
+                ),
+
+                Padding(
+                  padding: const EdgeInsets.only(left: 25),
+                  child: RichText(
+                    text: TextSpan(
+                      style: TextStyle(color: Colors.black),
                       children: [
-                        Text(
-                          '₹499',
-                          style: TextStyle(fontSize: 20, fontWeight: .bold),
-                        ),
-                        ElevatedButton(
-                          onPressed: () {},
-                          child: Text('Place Order'),
-                          style: ElevatedButton.styleFrom(
-                            shape: RoundedRectangleBorder(
-                              borderRadius: BorderRadiusGeometry.circular(10)
-                            ),
-                            foregroundColor: Colors.black,
-                            backgroundColor: Colors.amber,
+                        TextSpan(
+                          text: '51% Off',
+                          style: TextStyle(
+                            color: Colors.green,
+                            fontWeight: .bold,
+                            fontSize: 20,
                           ),
+                        ),
+                        TextSpan(
+                          text: '   ₹39',
+                          style: TextStyle(
+                            fontSize: 20,
+                            color: Colors.grey,
+                          ),
+                        ),
+                        TextSpan(
+                          text: '  ₹19\n',
+                          style: TextStyle(
+                            fontSize: 20,
+                            fontWeight: .bold,
+                          ),
+                        ),
+                        TextSpan(text: '\n'),
+                        TextSpan(
+                          text:
+                              'Get Full Warranty Coverage and protection against \ndamages. Add Extended Warranty to Make Your\nproducts',
+                          style: TextStyle(fontSize: 15),
                         ),
                       ],
                     ),
                   ),
-                ],
-              ),
+                ),
+
+                Divider(),
+
+                Container(
+                  padding: EdgeInsets.only(left: 20, right: 20),
+                  height: 100,
+                  width: double.infinity,
+                  color: Appcolor.secondaryColor,
+                  child: Row(
+                    mainAxisAlignment: .spaceBetween,
+                    children: [
+                      Text(
+                        '₹499',
+                        style: TextStyle(
+                          fontSize: 20,
+                          fontWeight: .bold,
+                        ),
+                      ),
+                      ElevatedButton(
+                        onPressed: () {},
+                        style: ElevatedButton.styleFrom(
+                          shape: RoundedRectangleBorder(
+                            borderRadius:
+                                BorderRadiusGeometry.circular(10),
+                          ),
+                          foregroundColor: Colors.black,
+                          backgroundColor: Colors.amber,
+                        ),
+                        child: Text('Place Order'),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
             ),
           ],
         ),

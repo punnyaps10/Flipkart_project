@@ -1,5 +1,5 @@
 import 'package:flipcart_project/core/appcolor.dart';
-import 'package:flipcart_project/view/pages/widget/allcategories.dart';
+import 'package:flipcart_project/view/widget/allcategories.dart';
 import 'package:flutter/material.dart';
 
 class Categories extends StatelessWidget {

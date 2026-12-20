@@ -1,8 +1,8 @@
 import 'package:flipcart_project/core/appcolor.dart';
-import 'package:flipcart_project/view/pages/widget/adscrolling.dart';
-import 'package:flipcart_project/view/pages/widget/popularpicks.dart';
-import 'package:flipcart_project/view/pages/widget/recentproductcard.dart';
-import 'package:flipcart_project/view/pages/widget/topcontainers.dart';
+import 'package:flipcart_project/view/widget/adscrolling.dart';
+import 'package:flipcart_project/view/widget/popularpicks.dart';
+import 'package:flipcart_project/view/widget/recentproductcard.dart';
+import 'package:flipcart_project/view/widget/topcontainers.dart';
 import 'package:flutter/material.dart';
 
 class Home extends StatelessWidget {
